@@ -8,7 +8,8 @@
     "start": "next start",
     "test": "vitest run",
     "test:watch": "vitest -w",
-    "lint": "eslint"
+    "lint": "eslint",
+    "new:component": "node scripts/newReactComponent.js"
   },
   "dependencies": {
     "next": "16.2.6",

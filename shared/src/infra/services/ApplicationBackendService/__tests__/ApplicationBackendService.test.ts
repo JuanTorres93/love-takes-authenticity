@@ -7,14 +7,16 @@ describe('ApplicationBackendService', () => {
     backendService = new ApplicationBackendService();
   });
 
-  it('should return socket response data', async () => {
-    const response = await backendService.sendMessage(
-      'senderId',
-      'conversationId',
-      'Hello, World!',
-    );
+  describe('Messages', () => {
+    it('should return socket response data', async () => {
+      const response = await backendService.sendMessage(
+        'senderId',
+        'conversationId',
+        'Hello, World!',
+      );
 
-    expect(response).toHaveProperty('status');
-    expect(response).toHaveProperty('data');
+      expect(response).toHaveProperty('status');
+      expect(response).toHaveProperty('data');
+    });
   });
 });
