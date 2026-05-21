@@ -3,7 +3,7 @@ import {
   createTestConversation,
   oneParticipantId,
 } from '../../../../tests/createEntitiesTest/conversationCreate';
-import { Conversation } from '../../entities/conversation/Conversation';
+import { Conversation } from '../../../domain/entities/conversation/Conversation';
 import { MemoryConversationsRepo } from '../Memory/MemoryConversationsRepo';
 
 const repos = [

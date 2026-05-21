@@ -2,7 +2,7 @@ import {
   createTestUserMatches,
   userMatchesTestCreateProps,
 } from '../../../../tests/createEntitiesTest/userMatchesCreate';
-import { UserMatches } from '../../entities/usermatches/UserMatches';
+import { UserMatches } from '../../../domain/entities/usermatches/UserMatches';
 import { MemoryUserMatchesRepo } from '../Memory/MemoryUserMatchesRepo';
 
 const repos = [

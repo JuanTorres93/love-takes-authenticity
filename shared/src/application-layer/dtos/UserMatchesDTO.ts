@@ -7,6 +7,6 @@ export type UserMatchesDTO = {
   unmatchedUserIds: string[];
   blockedUserIds: string[];
 
-  createdAt: Date;
-  updatedAt: Date;
+  createdAt: string;
+  updatedAt: string;
 };

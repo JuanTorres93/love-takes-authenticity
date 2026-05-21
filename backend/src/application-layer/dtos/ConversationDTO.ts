@@ -8,7 +8,7 @@ export function toConversationDTO(conversation: Conversation): ConversationDTO {
     id: conversation.id,
     participantIds: conversation.participantIds,
     messages: conversation.messages.map(toMessageDTO),
-    createdAt: conversation.createdAt,
-    updatedAt: conversation.updatedAt,
+    createdAt: conversation.createdAt.toISOString(),
+    updatedAt: conversation.updatedAt.toISOString(),
   };
 }

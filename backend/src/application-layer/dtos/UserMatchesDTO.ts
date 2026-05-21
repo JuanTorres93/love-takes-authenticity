@@ -12,7 +12,7 @@ export function toUserMatchesDTO(userMatches: UserMatches): UserMatchesDTO {
     unmatchedUserIds: userMatches.unmatchedUserIds,
     blockedUserIds: userMatches.blockedUserIds,
 
-    createdAt: userMatches.createdAt,
-    updatedAt: userMatches.updatedAt,
+    createdAt: userMatches.createdAt.toISOString(),
+    updatedAt: userMatches.updatedAt.toISOString(),
   };
 }

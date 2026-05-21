@@ -1,5 +1,5 @@
 import { createTestUserProfile } from '../../../../tests/createEntitiesTest/userProfileCreate';
-import { UserProfile } from '../../entities/userprofile/UserProfile';
+import { UserProfile } from '../../../domain/entities/userprofile/UserProfile';
 import { MemoryUserProfilesRepo } from '../Memory/MemoryUserProfilesRepo';
 
 const repos = [
