@@ -11,11 +11,11 @@ async function setup() {
 }
 
 describe('ConversationPage', () => {
-  it('should render the MessageSender component', async () => {
+  it('should render the DisplayConversation component', async () => {
     await setup();
 
-    const messageSenderElement = screen.getByTestId('message-sender');
+    const displayConversationElement = screen.getByTestId('display-conversation');
 
-    expect(messageSenderElement).toBeInTheDocument();
+    expect(displayConversationElement).toBeInTheDocument();
   });
 });
