@@ -15,6 +15,7 @@ export default defineConfig({
     globals: true, // use describe/it/expect without import
     environment: 'jsdom', // for React
     setupFiles: ['tests/setup.ts'],
+    env: { TZ: 'UTC' },
     include: ['src/**/__tests__/**/*.{spec,test}.{ts,tsx}', 'tests/**/*.{spec,test}.{ts,tsx}'],
   },
 });
