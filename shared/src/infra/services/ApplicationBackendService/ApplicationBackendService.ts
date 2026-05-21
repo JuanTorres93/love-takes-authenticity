@@ -1,11 +1,10 @@
 import dotenv from 'dotenv';
-import { ConversationDTO, MessageDTO, SocketResponseData, UserDTO } from 'shared';
-import { SOCKET_EVENTS } from 'shared';
+import { SOCKET_EVENTS, SocketResponseData } from 'shared';
 import { io } from 'socket.io-client';
 
 import { BackendService } from '../../../application-layer/services/BackendService.port';
 
-const { SEND_MESSAGE, GET_MESSAGE } = SOCKET_EVENTS;
+const { SEND_MESSAGE } = SOCKET_EVENTS;
 
 dotenv.config();
 
@@ -13,13 +12,8 @@ export class ApplicationBackendService implements BackendService {
   private serverUrl: string;
   private socket: ReturnType<typeof io> | null = null;
 
-  constructor() {
-    const envServerUrl = process.env.SERVER_URL_NO_TRAILING_SLASH;
-    if (!envServerUrl) {
-      throw new Error('SERVER_URL_NO_TRAILING_SLASH is not defined in environment variables');
-    }
-
-    this.serverUrl = envServerUrl;
+  constructor(url: string) {
+    this.serverUrl = url;
   }
 
   async sendMessage(

@@ -2,9 +2,10 @@ import { ApplicationBackendService } from '../ApplicationBackendService';
 
 describe('ApplicationBackendService', () => {
   let backendService: ApplicationBackendService;
+  const mockServerUrl = 'http://localhost:4444';
 
   beforeEach(() => {
-    backendService = new ApplicationBackendService();
+    backendService = new ApplicationBackendService(mockServerUrl);
   });
 
   describe('Messages', () => {
