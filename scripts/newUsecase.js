@@ -6,7 +6,7 @@ const path = require('path');
 
 // ---- Validate input ----
 
-const VALID_PROJECTS = ['backend', 'frontend-web', 'frontend-mobile'];
+const VALID_PROJECTS = ['backend', 'frontend-web', 'frontend-mobile', 'shared'];
 
 const projectArg = process.argv[2];
 const usecaseRaw = process.argv[3];

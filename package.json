@@ -20,6 +20,7 @@
     "prepare": "husky",
     "new-entity": "node scripts/newEntity.js",
     "new-usecase:backend": "node scripts/newUsecase.js backend",
+    "new-usecase:shared": "node scripts/newUsecase.js shared",
     "new-usecase:frontend-web": "node scripts/newUsecase.js frontend-web",
     "new-usecase:frontend-mobile": "node scripts/newUsecase.js frontend-mobile",
     "dev:backend": "npm run dev -w backend",
